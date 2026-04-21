@@ -1,0 +1,29 @@
+.workspace-insights-panel {
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 1rem 1.25rem;
+  background: var(--bg-muted);
+}
+
+.workspace-insights-panel__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.65rem;
+}
+
+.workspace-insights-panel__meta {
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+}
+
+.workspace-insights-panel__body {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--text-primary);
+}
+
+.workspace-insights-panel__body .formatted-markdown strong {
+  color: var(--primary);
+}

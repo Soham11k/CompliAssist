@@ -1,0 +1,101 @@
+{
+  "brand": { "name": "CompliAssist" },
+  "app": { "loading": "Loading your workspace…" },
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "profile": "MSME Profile",
+    "guidance": "Compliance Guidance",
+    "alerts": "Alerts & Deadlines",
+    "schemes": "Government programmes",
+    "loans": "Lending",
+    "assistant": "Assistant",
+    "storage": "Document vault",
+    "settings": "Settings",
+    "member": "Member",
+    "administrator": "Administrator",
+    "workspacePending": "Business profile pending"
+  },
+  "routes": {
+    "dashboard": "Dashboard",
+    "profile": "MSME Profile",
+    "guidance": "Compliance Guidance",
+    "alerts": "Alerts & Deadlines",
+    "schemes": "Government programmes",
+    "loans": "Lending programmes",
+    "assistant": "Assistant",
+    "storage": "Document vault",
+    "settings": "Settings",
+    "default": "CompliAssist"
+  },
+  "header": {
+    "orgDefault": "Signed-in organisation",
+    "help": "Help",
+    "notifications": "Notifications",
+    "logout": "Logout",
+    "complianceScore": "Compliance: {{score}}%"
+  },
+  "footer": {
+    "copyright": "© {{year}} CompliAssist",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "support": "Support",
+    "tagline": "MSME compliance, controlled document storage, and programme intelligence in one workspace."
+  },
+  "login": {
+    "title": "Sign in",
+    "subtitle": "Secure access to your MSME compliance workspace, document vault, and programme intelligence.",
+    "email": "Work email",
+    "password": "Password",
+    "remember": "Keep me signed in on this device",
+    "submit": "Sign in",
+    "submitting": "Signing in…",
+    "registerPrompt": "New to CompliAssist?",
+    "registerLink": "Create an account with your email",
+    "passwordReset": "Password reset: contact your organisation administrator.",
+    "evalHint": "First-time or evaluation install: see README.md → Evaluation sign-in for the bundled email and password.",
+    "devSummary": "Local / evaluation sign-in",
+    "devBundled": "Bundled tenant: admin@technova.com · password in README.md (Evaluation sign-in). If login still fails, reset data with npm run reset:data then restart the server."
+  },
+  "register": {
+    "title": "Create your account",
+    "subtitle": "Register with your work email to access the MSME workspace. Demo organisation data is shared until multi-tenant workspaces are enabled.",
+    "name": "Your name (optional)",
+    "namePh": "e.g. Priya Sharma",
+    "email": "Work email",
+    "password": "Password",
+    "passwordPh": "At least 8 characters",
+    "confirm": "Confirm password",
+    "confirmPh": "Re-enter password",
+    "remember": "Keep me signed in on this device",
+    "submit": "Create account",
+    "submitting": "Creating account…",
+    "haveAccount": "Already have an account?",
+    "signIn": "Sign in"
+  },
+  "workspace": {
+    "nonIndiaBanner": "Compliance pack: {{region}} — international SME template is active (programmes, loans, and checklists are illustrative). Switch to India in Settings for the full India MSME demo catalogue.",
+    "settingsLink": "Open Settings"
+  },
+  "settings": {
+    "regionHelp": "Catalogues, schemes, and assistant answers load for this region. Additional countries roll out as separate packs (same app shell, different rules and portals)."
+  },
+  "workspace": {
+    "title": "Workspaces & team",
+    "intro": "Each account has a personal workspace. Create a team workspace to share compliance data with colleagues who already have CompliAssist accounts.",
+    "activeLabel": "Active workspace",
+    "personal": "personal",
+    "switched": "Workspace updated.",
+    "createTeamLabel": "New team workspace",
+    "createTeamPlaceholder": "e.g. Finance & compliance",
+    "createTeamAction": "Create",
+    "teamCreated": "Team workspace created. You are now viewing it.",
+    "inviteTitle": "Invite a teammate",
+    "inviteHint": "The person must register first with the same email you enter here.",
+    "inviteEmail": "Their work email",
+    "inviteRole": "Access level",
+    "roleMember": "Member (edit shared data)",
+    "roleAdmin": "Admin (invite others)",
+    "inviteAction": "Add to workspace",
+    "inviteSent": "Member added."
+  }
+}

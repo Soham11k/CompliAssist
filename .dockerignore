@@ -1,0 +1,12 @@
+node_modules
+dist
+.git
+tmp
+*.md
+.env
+.env.*
+!.env.example
+e2e
+playwright-report
+test-results
+.cursor

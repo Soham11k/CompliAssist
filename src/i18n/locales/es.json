@@ -1,0 +1,101 @@
+{
+  "brand": { "name": "CompliAssist" },
+  "app": { "loading": "Cargando tu espacio de trabajo…" },
+  "sidebar": {
+    "dashboard": "Panel",
+    "profile": "Perfil MSME",
+    "guidance": "Guía de cumplimiento",
+    "alerts": "Alertas y plazos",
+    "schemes": "Programas gubernamentales",
+    "loans": "Financiación",
+    "assistant": "Asistente",
+    "storage": "Bóveda de documentos",
+    "settings": "Ajustes",
+    "member": "Miembro",
+    "administrator": "Administrador",
+    "workspacePending": "Perfil empresarial pendiente"
+  },
+  "routes": {
+    "dashboard": "Panel",
+    "profile": "Perfil MSME",
+    "guidance": "Guía de cumplimiento",
+    "alerts": "Alertas y plazos",
+    "schemes": "Programas gubernamentales",
+    "loans": "Programas de financiación",
+    "assistant": "Asistente",
+    "storage": "Bóveda de documentos",
+    "settings": "Ajustes",
+    "default": "CompliAssist"
+  },
+  "header": {
+    "orgDefault": "Organización conectada",
+    "help": "Ayuda",
+    "notifications": "Notificaciones",
+    "logout": "Cerrar sesión",
+    "complianceScore": "Cumplimiento: {{score}}%"
+  },
+  "footer": {
+    "copyright": "© {{year}} CompliAssist",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "support": "Soporte",
+    "tagline": "Cumplimiento MSME, almacenamiento documental controlado e inteligencia de programas en un solo espacio."
+  },
+  "login": {
+    "title": "Iniciar sesión",
+    "subtitle": "Acceso seguro a tu espacio de cumplimiento MSME, bóveda documental e inteligencia de programas.",
+    "email": "Correo de trabajo",
+    "password": "Contraseña",
+    "remember": "Mantener la sesión en este dispositivo",
+    "submit": "Entrar",
+    "submitting": "Entrando…",
+    "registerPrompt": "¿Nuevo en CompliAssist?",
+    "registerLink": "Crear una cuenta con tu correo",
+    "passwordReset": "Restablecer contraseña: contacta al administrador de tu organización.",
+    "evalHint": "Instalación de prueba: consulta README.md → Evaluation sign-in para el correo y contraseña de demostración.",
+    "devSummary": "Inicio local / evaluación",
+    "devBundled": "Inquilino demo: admin@technova.com · contraseña en README.md. Si falla, ejecuta npm run reset:data y reinicia el servidor."
+  },
+  "register": {
+    "title": "Crear tu cuenta",
+    "subtitle": "Regístrate con tu correo de trabajo. Los datos de la organización demo se comparten hasta que existan espacios multi-inquilino.",
+    "name": "Tu nombre (opcional)",
+    "namePh": "p. ej. Priya Sharma",
+    "email": "Correo de trabajo",
+    "password": "Contraseña",
+    "passwordPh": "Al menos 8 caracteres",
+    "confirm": "Confirmar contraseña",
+    "confirmPh": "Vuelve a escribir la contraseña",
+    "remember": "Mantener la sesión en este dispositivo",
+    "submit": "Crear cuenta",
+    "submitting": "Creando cuenta…",
+    "haveAccount": "¿Ya tienes cuenta?",
+    "signIn": "Iniciar sesión"
+  },
+  "workspace": {
+    "nonIndiaBanner": "Paquete: {{region}} — plantilla internacional PYME activa (programas y préstamos ilustrativos). Elige India en Ajustes para el catálogo demo completo India MSME.",
+    "settingsLink": "Abrir Ajustes"
+  },
+  "settings": {
+    "regionHelp": "Los catálogos, esquemas y respuestas del asistente siguen la región seleccionada. Más países llegarán como paquetes separados."
+  },
+  "workspace": {
+    "title": "Espacios de trabajo y equipo",
+    "intro": "Cada cuenta tiene un espacio personal. Cree un espacio de equipo para compartir el cumplimiento con compañeros que ya tengan cuenta en CompliAssist.",
+    "activeLabel": "Espacio activo",
+    "personal": "personal",
+    "switched": "Espacio de trabajo actualizado.",
+    "createTeamLabel": "Nuevo espacio de equipo",
+    "createTeamPlaceholder": "p. ej. Finanzas y cumplimiento",
+    "createTeamAction": "Crear",
+    "teamCreated": "Espacio de equipo creado. Ahora lo está viendo.",
+    "inviteTitle": "Invitar a un compañero",
+    "inviteHint": "La persona debe registrarse primero con el mismo correo que indica aquí.",
+    "inviteEmail": "Su correo de trabajo",
+    "inviteRole": "Nivel de acceso",
+    "roleMember": "Miembro (editar datos compartidos)",
+    "roleAdmin": "Administrador (invitar a otros)",
+    "inviteAction": "Añadir al espacio",
+    "inviteSent": "Miembro añadido."
+  }
+}

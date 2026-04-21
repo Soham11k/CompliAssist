@@ -1,0 +1,16 @@
+services:
+  compliassist:
+    build: .
+    ports:
+      - '8787:8787'
+    environment:
+      PORT: '8787'
+      HOST: '0.0.0.0'
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4o-mini}
+    volumes:
+      - compliassist-data:/app/backend/data
+      - compliassist-uploads:/app/backend/uploads
+volumes:
+  compliassist-data:
+  compliassist-uploads:

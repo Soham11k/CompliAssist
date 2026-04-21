@@ -1,0 +1,40 @@
+.not-found {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+}
+
+.not-found-card {
+  max-width: 440px;
+  text-align: center;
+  padding: 2.5rem 2rem;
+}
+
+.not-found-code {
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin: 0 0 0.5rem;
+  letter-spacing: 0.04em;
+}
+
+.not-found-card h1 {
+  font-size: 1.35rem;
+  margin-bottom: 0.65rem;
+}
+
+.not-found-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  justify-content: center;
+  margin-top: 1.75rem;
+}
+
+.not-found-actions a {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}

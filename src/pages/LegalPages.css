@@ -1,0 +1,40 @@
+.legal-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  background: var(--bg-page, #f1f5f9);
+}
+
+.legal-page-card {
+  width: 100%;
+  max-width: 640px;
+  padding: 2rem 2.25rem;
+}
+
+.legal-back {
+  display: inline-block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--primary);
+  text-decoration: none;
+  margin-bottom: 1.25rem;
+}
+
+.legal-back:hover {
+  text-decoration: underline;
+}
+
+.legal-page-card h1 {
+  font-size: 1.65rem;
+  margin-bottom: 1rem;
+}
+
+.legal-body {
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.legal-body p + p {
+  margin-top: 0.85rem;
+}

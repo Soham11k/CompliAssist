@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+      - run: npm run smoke:test
+      - name: E2E (Playwright)
+        env:
+          BASE_URL: http://127.0.0.1:8791
+        run: |
+          mkdir -p tmp/e2e-data-ci tmp/e2e-uploads-ci
+          COMPLIASSIST_DATA_DIR="$PWD/tmp/e2e-data-ci" COMPLIASSIST_UPLOAD_DIR="$PWD/tmp/e2e-uploads-ci" PORT=8791 node backend/server.js &
+          SERVER_PID=$!
+          npx wait-on -t 60000 http-get://127.0.0.1:8791/api/health
+          npx playwright install --with-deps chromium
+          npm run test:e2e
+          kill $SERVER_PID || true
